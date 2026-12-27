@@ -66,6 +66,6 @@ Edita las instrucciones en inglés bajo `skills/`. Mantén el nombre de cada car
 
 [Guía de evaluación](evaluation/README.es.md) · [Casos repetibles en inglés](evaluation/cases.md) · [Investigación y referencias visuales](docs/references.md#español)
 
-## Candidatos para próximas versiones
+## Mapa de expansión
 
-`anthropomorphism`, `criticism`, `writing`, `research`, `design`, `code`, `video`, `animation`, `audio`, `music`, `presentations` y `data`. Otros CLI, IDE y chats con acceso web son posibles destinos. En la v1, `animals` ya cubre la humanización intencional y accidental.
+Consulta las ramas propuestas para `images` y `answers`, la categoría `ui` y las fuentes y casos piloto de las próximas áreas. [Mapa de expansión de skills](docs/roadmap.es.md)

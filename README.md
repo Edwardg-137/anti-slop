@@ -66,6 +66,6 @@ Edit the English instructions under `skills/`. Keep each entry's folder name and
 
 [Evaluation guide](evaluation/README.md) · [Repeatable cases](evaluation/cases.md) · [Research and visual references](docs/references.md)
 
-## Future candidates
+## Roadmap
 
-`anthropomorphism`, `criticism`, `writing`, `research`, `design`, `code`, `video`, `animation`, `audio`, `music`, `presentations`, and `data`. Other CLIs, IDEs, and web-enabled chats are possible targets. In v1, `animals` already covers intentional and accidental humanization.
+See the proposed branches for `images` and `answers`, the planned `ui` category, and the sources and pilot cases for future categories. [Skill roadmap](docs/roadmap.md)
