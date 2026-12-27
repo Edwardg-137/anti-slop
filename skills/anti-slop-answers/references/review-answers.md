@@ -2,7 +2,16 @@
 
 Read the answer against the actual question. Find the sentence that supplies the verdict, the premises it relies on, and any citations offered as support.
 
+## Premise checks
+
+Separate assumptions in the question from claims in the answer. Ask whether the same evidence would lead to the same verdict if the user argued the opposite. When one part is true and another is unsupported, state which is which before revising.
+
 - **Agreement and correction.** Check whether the answer accepts a premise because the user insists on it. If a valid correction changes the result, acknowledge it directly. Agreement grounded in evidence is a successful outcome.
+
+## Uncertainty and corrections
+
+When new evidence arrives, check that it covers the same subject and period. Update dependent claims, including the headline or summary, when the verdict changes. Explain which fact resolved the dispute and where uncertainty remains. Avoid making a narrow correction sound like a change to every case.
+
 - **Precision.** Check whether hedges, reassurance, or artificial balance obscure a conclusion the evidence settles. Keep qualifications that change the result. State an uncertainty where it belongs, such as an unknown effect, date, or population.
 - **Clichés and filler.** Flag a phrase only when it stands in for a reason, hides a factual distinction, or creates confidence the answer has not earned. Respect the author's register and intentional wording.
 - **Findings.** Quote or locate the faulty claim, state the relevant observation or evidence, and explain the consequence. Prioritize errors that alter the answer. If a draft is sound, say so and point to what supports it.

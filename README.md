@@ -7,7 +7,7 @@ anti-slop is a Codex CLI skill package for creating and reviewing images, checki
 | Entry point | Use it for |
 | --- | --- |
 | `$anti-slop-images` | Create, edit, regenerate, or review images. Load and combine `2d-art`, `animals`, `realism`, and `sketch` as needed. 2D art is the focus of v1. |
-| `$anti-slop-answers` | Verify claims, correct an answer, or review whether its conclusions and citations are supported. It branches into verifying claims and reviewing answers. |
+| `$anti-slop-answers` | Verify claims, correct an answer, or review whether its conclusions and citations are supported. Use `research` to find sources, reconcile discrepancies and synthesize evidence. |
 | `$anti-slop-ui` | Build, review or revise interfaces. Combine visual direction, responsive layout, flows, accessibility, design systems, copy and motion. |
 
 ## Install in a project
