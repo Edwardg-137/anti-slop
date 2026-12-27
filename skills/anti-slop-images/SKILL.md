@@ -14,10 +14,11 @@ Read the branches that apply. Combine them when the brief calls for more than on
 | --- | --- |
 | [2D art](references/2d-art.md) | The work is a 2D illustration, painting, print, or graphic image. Consider visual language, hierarchy, and setting. |
 | [Animals](references/animals.md) | Identity, anatomy, posture, or expression of an animal matters, including deliberate humanization. |
+| [Anthropomorphism](references/anthropomorphism.md) | An animal performs a human action, the degree of humanization matters, or the expression may conflict with the brief. Combine with animals. |
 | [Realism](references/realism.md) | The brief calls for physically believable light, space, materials, or anatomy. |
 | [Sketch](references/sketch.md) | The piece is a study, rough, or sketch and its construction or level of finish matters. |
 
-A 2D fox illustration uses 2D art and animals. An anatomical wolf sketch uses animals and sketch, with realism when physical fidelity is part of the goal.
+A 2D fox illustration uses 2D art and animals. Add anthropomorphism for a fox deliberately acting as a person. An anatomical wolf sketch uses animals and sketch, with realism when physical fidelity is part of the goal.
 
 ## Create or revise
 
