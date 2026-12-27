@@ -65,9 +65,3 @@ $anti-slop-ui Review the inventory form and fix the retry flow so it keeps the e
 ```
 
 Edit the English instructions under `skills/`. Keep each entry's folder name and `name` in `SKILL.md` in sync, and keep the branch files with their entry point. To try changes, sync all three directories from the checkout to your chosen install scope after reviewing any local edits. Keep the license with redistributed copies. [Agent Skills Specification](https://agentskills.io/specification)
-
-[Evaluation guide](evaluation/README.md) · [Repeatable cases](evaluation/cases.md) · [Research and visual references](docs/references.md)
-
-## Roadmap
-
-See the pilot branches for `images` and `answers`, the `ui` pilot, and the sources and pilot cases for future categories. [Skill roadmap](docs/roadmap.md)

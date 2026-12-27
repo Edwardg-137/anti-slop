@@ -65,9 +65,3 @@ $anti-slop-ui Revisa el formulario de inventario y corrige el reintento sin perd
 ```
 
 Edita las instrucciones en inglés bajo `skills/`. Mantén el nombre de cada carpeta igual al campo `name` de su `SKILL.md` y conserva las ramas junto a su punto de entrada. Para probar cambios, sincroniza las tres carpetas con la ubicación donde las instalaste después de revisar posibles ediciones locales. Conserva la licencia al redistribuir copias. [Especificación de Agent Skills](https://agentskills.io/specification)
-
-[Guía de evaluación](evaluation/README.es.md) · [Casos repetibles en inglés](evaluation/cases.md) · [Investigación y referencias visuales](docs/references.md#español)
-
-## Mapa de expansión
-
-Consulta las ramas piloto de `images` y `answers`, la categoría `ui` y las fuentes y casos piloto de las próximas áreas. [Mapa de expansión de skills](docs/roadmap.es.md)
