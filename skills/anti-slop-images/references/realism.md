@@ -1,0 +1,10 @@
+# Realism
+
+Check whether the image could occupy the same physical space under the conditions implied by the brief. Match the requested degree of fidelity, including any intentional departure.
+
+- **Light.** Infer the key light from highlights and cast shadows. Check direction, softness, color, bounce, and contact shadows across subject and setting. Local variations can be plausible when the scene contains multiple sources or occluders.
+- **Materials.** Compare surface behavior under the same light. Check reflection shape and sharpness, roughness, translucency, texture scale, and whether wear follows contact or use.
+- **Perspective and scale.** Compare horizon or eye level, convergence, foreshortening, occlusion, and apparent sizes of objects sharing the ground plane. Account for deliberate lens or perspective effects.
+- **Anatomy.** Check the underlying masses and joints, weight support, and how forms turn under the light. Use a suitable reference for an unfamiliar structure or pose.
+
+For a daylight storefront, a high reflected sky can coexist with a dark interior. If every material shows the same sharp highlight, identify where the inconsistency makes glass, painted wood, or concrete harder to distinguish.
